@@ -1,0 +1,33 @@
+{
+ "n": 3544,
+ "name": "Portrait Lighting Practice Coach",
+ "function": "plans a gentle practice routine for portrait frames: sessions, frames, review time and a 4-week goal",
+ "palette": "#f472b6",
+ "layout": "rail",
+ "port": 35440,
+ "defaults": [
+  3.0,
+  36.0,
+  30.0,
+  25.0
+ ],
+ "result": [
+  1.8,
+  90.0,
+  27.0,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Frames per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Frames per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"44\" r=\"22\" fill=\"#f472b6\"/><path d=\"M22 106 #f472b630 80 90 80 98 106Z\" fill=\"#f472b6\" opacity=\".8\"/></svg>"
+}
