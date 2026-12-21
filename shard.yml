@@ -1,0 +1,10 @@
+name: ara3544
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Portrait Lighting Practice Coach — plans a gentle practice routine for portrait frames: sessions, frames, review time and a 4-week goal (ARA 3544, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3544:
+    main: src/main.cr
